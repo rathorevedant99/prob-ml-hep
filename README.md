@@ -149,7 +149,3 @@ This project builds upon the [SALT framework](https://gitlab.cern.ch/atlas-flavo
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit issues, feature requests, or pull requests to improve the project.
